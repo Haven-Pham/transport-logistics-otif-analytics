@@ -33,7 +33,7 @@ Project 2 - Transportation and Logistics Analytics/
 * **Power BI** 📊: Power Query, star schema, **27 DAX measures**, PBIP / TMDL / PBIR, region → shipment drill-through, GPS scatter map
 * **PowerPoint**: board storytelling with native, editable charts
 
-**Run it:** open the notebook and *Run All*, then open `04_PowerBI/Transport_Logistics_OTIF.pbip` and click **Refresh**.
+**Run it:** open the notebook and *Run All*, then open `04_PowerBI/Transport_Logistics_OTIF.pbip`, set the `DataFolder` parameter to your local `02_Data/processed/` folder (Transform data → Edit parameters), then click **Refresh**.
 
 ## 🧹 4. Data Cleaning Highlights
 

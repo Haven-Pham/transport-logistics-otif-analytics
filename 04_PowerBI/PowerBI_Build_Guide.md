@@ -6,7 +6,7 @@ This folder contains a **Power BI Project (PBIP)**: `Transport_Logistics_OTIF.pb
 
 1. Install / update **Power BI Desktop** (tested on version 2.153, April 2026).
 2. Double-click **`Transport_Logistics_OTIF.pbip`**.
-3. If the project folder is **not** at the original path, go to **Transform data → Edit parameters → `DataFolder`** and paste the full path of `02_Data/processed/` (it must end with a backslash `\`).
+3. Before the first refresh, go to **Transform data → Edit parameters → `DataFolder`** and paste the full path of `02_Data/processed/` (it must end with a backslash `\`).
 4. Click **Refresh** (or *Refresh now* on the yellow banner). All visuals fill with data.
 5. Optional: **File → Save as → .pbix** if you need a single file to share or publish.
 
